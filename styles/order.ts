@@ -133,6 +133,34 @@ quantityText: {
   fontSize: 16,
   fontWeight: "600",
 },
+paymentMethod: {
+  flexDirection: "row",
+  justifyContent: "space-between",
+  alignItems: "center",
+  backgroundColor: "#FFFFFF",
+  padding: 16,
+  borderRadius: 16,
+  marginHorizontal: 20,
+  marginTop: 12,
+  borderWidth: 1,
+  borderColor: "#F3F4F6",
+},
+
+paymentLabel: {
+  color: "#6B7280",
+  fontSize: 14,
+},
+
+paymentValue: {
+  marginTop: 4,
+  fontWeight: "600",
+  fontSize: 16,
+},
+
+chevron: {
+  fontSize: 24,
+  color: "#9CA3AF",
+},
 
 });
 

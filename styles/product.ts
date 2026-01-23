@@ -1,4 +1,6 @@
 import { StyleSheet } from "react-native";
+import { fonts } from "@/constants/fonts";
+
 
 export const styles = StyleSheet.create({
   container: {
@@ -20,12 +22,14 @@ export const styles = StyleSheet.create({
 
   title: {
     fontSize: 24,
-    fontWeight: "600",
+    // fontWeight: "600",
+    ...fonts.semibold,
   },
 
   subtitle: {
     color: "#6B7280",
     marginTop: 4,
+    ...fonts.body
   },
 
   ratingRow: {
@@ -36,11 +40,13 @@ export const styles = StyleSheet.create({
 
   rating: {
     color: "#C67C4E",
-    fontWeight: "600",
+    // fontWeight: "600",
+    ...fonts.semibold
   },
 
   ratingCount: {
     color: "#9CA3AF",
+    ...fonts.body,
     marginLeft: 8,
   },
 
@@ -52,6 +58,7 @@ export const styles = StyleSheet.create({
   description: {
     color: "#6B7280",
     lineHeight: 24,
+    ...fonts.body
   },
 
   sizeRow: {
@@ -75,8 +82,9 @@ export const styles = StyleSheet.create({
   },
 
   sizeText: {
-    fontWeight: "600",
+    // fontWeight: "600",
     color: "#4B5563",
+    ...fonts.medium
   },
 
   sizeTextActive: {
@@ -95,12 +103,14 @@ export const styles = StyleSheet.create({
   priceLabel: {
     color: "#9CA3AF",
     fontSize: 14,
+    ...fonts.body
   },
 
   price: {
     color: "#C67C4E",
     fontSize: 20,
-    fontWeight: "600",
+    // fontWeight: "600",
+    ...fonts.semibold
   },
 
   addButton: {
@@ -112,6 +122,7 @@ export const styles = StyleSheet.create({
 
   addButtonText: {
     color: "#FFFFFF",
-    fontWeight: "600",
+    // fontWeight: "600",
+    ...fonts.semibold
   },
 });

@@ -1,11 +1,14 @@
 import { View, Text, ScrollView, StyleSheet } from "react-native";
 import { styles } from "@/styles/order";
 import { useState } from "react";
+import { router } from "expo-router";
 
 
 export default function OrderScreen() {
 
-    const [quantity, setQuantity] = useState(1)
+    const [quantity, setQuantity] = useState(1);
+    const [paymentMethod, setPaymentMethod] = useState("Cash");
+
   return (
     <ScrollView style={styles.container}>
 
@@ -80,9 +83,23 @@ export default function OrderScreen() {
         </View>
       </View>
 
+
+        {/* Payment Method */}
+<View style={styles.paymentMethod}>
+  <View>
+    <Text style={styles.paymentLabel}>Cash / Wallet</Text>
+    <Text style={styles.paymentValue}>
+      {paymentMethod} • $5.53
+    </Text>
+  </View>
+
+  <Text style={styles.chevron}>›</Text>
+</View>
+
       {/* Order Button */}
       <View style={styles.orderButton}>
-        <Text style={styles.orderButtonText}>Order</Text>
+        <Text style={styles.orderButtonText}
+        onPress={() => router.push("/delivery")}>Order</Text>
       </View>
 
     </ScrollView>

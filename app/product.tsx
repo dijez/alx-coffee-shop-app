@@ -64,7 +64,7 @@ export default function ProductScreen() {
 
         <Pressable onPress={() => router.push("/order")}>
         <View style={styles.addButton}>
-          <Text style={styles.addButtonText}>Add to Cart</Text>
+          <Text style={styles.addButtonText}>Buy Now</Text>
         </View>
         </Pressable>
       </View>
