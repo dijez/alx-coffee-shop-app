@@ -11,15 +11,23 @@ const styles = StyleSheet.create({
     justifyContent: "space-between",
     alignItems: "center",
     padding: 16,
+    marginTop: 20,
   },
 back: {
   fontSize: 22,
   color: "#111827",
 },
-mapPlaceholder: {
-  flex: 1,
-  backgroundColor: "#E5E7EB",
+mapContainer: {
+  width: "100%",
+  height: 560,
+  // position: "relative",
 },
+mapImage: {
+  width: "100%",
+  height: "100%",
+  resizeMode: "cover",
+},
+
 infoCard: {
   backgroundColor: "#FFFFFF",
   padding: 20,

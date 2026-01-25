@@ -25,7 +25,14 @@ export default function DeliveryScreen() {
 </View>
 
       {/* Map Placeholder */}
-      <View style={styles.mapPlaceholder} />
+      <View style={styles.mapContainer} >
+
+      <Image
+    source={require("@/assets/images/Delivery.png")}
+    style={styles.mapImage}
+    />
+    </View>
+
 
       {/* Delivery Info */}
       <View style={styles.infoCard}>
