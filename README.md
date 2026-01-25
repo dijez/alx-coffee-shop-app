@@ -134,6 +134,35 @@ The post includes:
 
 ---
 
+
+🔗 Submission Links
+
+GitHub Repository:
+https://github.com/dijez/alx-coffee-shop-app
+
+Demo Video Post:
+
+---
+
+
+## 🙌 Credits
+
+UI Design: namdesign
+
+Development: Khadija Ahmad
+
+---
+
+
+## 🏁 Conclusion
+
+This project demonstrates the ability to convert UI designs into a functional React Native application with clean code, smooth navigation, and visually accurate layouts. It reflects practical mobile UI development skills suitable for real-world applications.
+
+Thank you for reviewing this project! ☕️
+
+---
+
+
 ## 📂 Project Structure
 
 ```txt
@@ -161,6 +190,10 @@ alx-coffee-shop-app/
 │
 ├── README.md
 └── package.json
+
+
+---
+
 
 
 

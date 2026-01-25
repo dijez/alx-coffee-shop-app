@@ -13,7 +13,7 @@ const styles = StyleSheet.create({
     gap: 100,
     marginBottom: 20,
     flexDirection: "row",
-    justifyContent: "center",
+    // justifyContent: "center",
     paddingHorizontal: 20,
   },
   

@@ -7,11 +7,11 @@ export default function DeliveryScreen() {
     <View style={styles.container}>
 
         {/* Location Bar */}
-    <View style={styles.locationBar}>
+    {/* <View style={styles.locationBar}>
         <Text style={styles.locationText}>
             Jl. Kpg Sutoyo, Bilzen
         </Text>
-    </View>
+    </View> */}
 
       {/* Header */}
      <View style={styles.header}>
