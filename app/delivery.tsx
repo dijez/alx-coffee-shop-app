@@ -1,4 +1,4 @@
-import { View, Text, StyleSheet } from "react-native";
+import { View, Text, StyleSheet , Image} from "react-native";
 import { styles } from "@/styles/delivery";
 
 
@@ -14,11 +14,15 @@ export default function DeliveryScreen() {
     </View>
 
       {/* Header */}
-      <View style={styles.header}>
-        <Text style={styles.back}>‹</Text>
-        <Text style={styles.title}>Delivery</Text>
-        <View style={{ width: 24 }} />
-      </View>
+     <View style={styles.header}>
+  <View style={styles.iconCircle}>
+    <Text style={styles.back}>‹</Text>
+  </View>
+
+  <Text style={styles.title}>Delivery</Text>
+
+  <View style={{ width: 40 }} />
+</View>
 
       {/* Map Placeholder */}
       <View style={styles.mapPlaceholder} />
@@ -29,7 +33,7 @@ export default function DeliveryScreen() {
         <Text style={styles.address}>
           Delivery to Jl. Kpg Sutoyo
         </Text>
-
+</View>
         {/* Progress Bar */}
         <View style={styles.progressContainer}>
         {[1, 2, 3, 4].map((step, index) => (
@@ -47,24 +51,33 @@ export default function DeliveryScreen() {
 
         {/* Delivery Status */}
         <View style={styles.statusRow}>
-        {/* <View style={styles.statusIcon} /> */}
-        <View>
-            <Text style={styles.statusTitle}>Delivered your order</Text>
-            <Text style={styles.statusSubtitle}>
-              We deliver your goods to you in the shortest possible time.
-            </Text>
-        </View>
-        </View>
+  <View style={styles.statusIcon}>
+    <Image
+      source={require("@/assets/icon/Icon (5).png")}
+      style={styles.statusIconImage}
+    />
+  </View>
+
+  <View style={styles.statusText}>
+    <Text style={styles.statusTitle}>Delivered your order</Text>
+    <Text style={styles.statusSubtitle}>
+      We deliver your goods to you in the shortest possible time.
+    </Text>
+  </View>
+</View>
 
         {/* Courier */}
         <View style={styles.courierRow}>
-          <View style={styles.avatar} />
-          <View>
-            <Text style={styles.courierName}>Brooklyn Simmons</Text>
-            <Text style={styles.courierRole}>Personal Courier</Text>
-          </View>
-        </View>
-      </View>
+  <Image
+    source={require("@/assets/images/Profile.png")}
+    style={styles.avatar}
+  />
+
+  <View>
+    <Text style={styles.courierName}>Brooklyn Simmons</Text>
+    <Text style={styles.courierRole}>Personal Courier</Text>
+  </View>
+</View>
 
     </View>
   );

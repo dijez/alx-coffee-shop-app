@@ -2,7 +2,7 @@ import { StyleSheet } from "react-native";
 
 const styles = StyleSheet.create({
   card: {
-    width: "48%",
+    // width: "48%",
     backgroundColor: "#fff",
     borderRadius: 20,
     marginBottom: 20,
@@ -22,6 +22,8 @@ const styles = StyleSheet.create({
     height: 120,
     borderTopLeftRadius: 20,
     borderTopRightRadius: 20,
+    borderBottomRightRadius: 20,
+    borderBottomLeftRadius: 20,
   },
 
   info: {

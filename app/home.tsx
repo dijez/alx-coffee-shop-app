@@ -1,6 +1,6 @@
-import { ScrollView, Text, View, StyleSheet, Pressable } from "react-native";
+import { ScrollView, Text, View, StyleSheet, Pressable,Image, TouchableOpacity } from "react-native";
 import CoffeeCard from "@/components/CoffeeCard";
-import { Link } from "expo-router";
+import { Link, router } from "expo-router";
 import { styles } from "@/styles/home";
 
 
@@ -29,13 +29,20 @@ export default function Index() {
         </View>
 
         {/* Promo */}
-        <View style={styles.promoCard}>
-          <Text style={styles.promoLabel}>Promo</Text>
-          {/* <Text style={styles.promoTitle}>Buy one get</Text> */}
-          {/* <Text style={styles.promoTitle}>one FREE</Text> */}
-        </View>
-      </View>
+<View style={styles.promoCard}>
+  <Image
+    source={require("@/assets/images/Banner-1.png")}
+    style={styles.promoImage}
+  />
 
+  <View style={styles.promoOverlay}>
+    <View style={styles.promoBadge}>
+      <Text style={styles.promoBadgeText}>Promo</Text>
+    </View>
+
+  </View>
+</View>
+</View>
       {/* LIGHT AREA */}
       <View style={styles.lightSection}>
         {/* Categories */}
@@ -58,22 +65,171 @@ export default function Index() {
         {/* Coffee Cards */}
         <View style={styles.cardsRow}>
 
-          <Link href="/product" asChild>
-          <Pressable android_ripple={{color: "#eee"}}>
+          {/* <Link href="/product" asChild>
+          <Pressable style={styles.cardWrapper} >
           <CoffeeCard />
           </Pressable>
           </Link>
 
           <Link href="/product" asChild>
-          <Pressable>
+          <Pressable style={styles.cardWrapper}>
           <CoffeeCard />
           </Pressable>
           </Link>
-          
-          
+
+          <Link href="/product" asChild>
+          <Pressable style={styles.cardWrapper}>
           <CoffeeCard />
+          </Pressable>
+          </Link>
+
+          <Link href="/product" asChild>
+          <Pressable style={styles.cardWrapper}>
           <CoffeeCard />
-          <CoffeeCard />
+          </Pressable>
+          </Link> */}
+
+            <Link href="/product" asChild>
+            <Pressable style={styles.card}>
+
+      {/* <View style={styles.card}> */}
+      {/* Coffee Image */}
+      <Image
+              source={require("@/assets/images/product-1.png")}
+              // style={styles.imagePlaceholder}
+              style={styles.image}
+              />
+
+      {/* Info */}
+      <View style={styles.info}>
+        <Text style={styles.title}>Caffe Moncha</Text>
+        <Text style={styles.subtitle}>Deep Foam</Text>
+
+        {/* Bottom row */}
+        <View style={styles.bottomRow}>
+          <Text style={styles.price}>$4.53</Text>
+
+          <TouchableOpacity style={styles.addButton}>
+            <Text style={styles.addButtonText}>+</Text>
+          </TouchableOpacity>
+        </View>
+      </View>
+    {/* </View> */}
+              </Pressable>
+              </Link>
+
+
+
+            <Link href="/product" asChild>
+            <Pressable style={styles.card}>
+
+      {/* <View style={styles.card}> */}
+      {/* Coffee Image */}
+      <Image
+              source={require("@/assets/images/product-2.png")}
+              // style={styles.imagePlaceholder}
+              style={styles.image}
+              />
+
+      {/* Info */}
+      <View style={styles.info}>
+        <Text style={styles.title}>Cappuccino</Text>
+        <Text style={styles.subtitle}>With chocolate</Text>
+
+        {/* Bottom row */}
+        <View style={styles.bottomRow}>
+          <Text style={styles.price}>$4.53</Text>
+
+          <TouchableOpacity style={styles.addButton}>
+            <Text style={styles.addButtonText}>+</Text>
+          </TouchableOpacity>
+        </View>
+      </View>
+    {/* </View> */}
+              </Pressable>
+              </Link>
+
+
+            <Link href="/product" asChild>
+            <Pressable style={styles.card}>
+
+      {/* <View style={styles.card}> */}
+      {/* Coffee Image */}
+      <Image
+              source={require("@/assets/images/product-3.png")}
+              // style={styles.imagePlaceholder}
+              style={styles.image}
+              />
+
+      {/* Info */}
+      <View style={styles.info}>
+        <Text style={styles.title}>Cappuccino</Text>
+        <Text style={styles.subtitle}>With chocolate</Text>
+
+        {/* Bottom row */}
+        <View style={styles.bottomRow}>
+          <Text style={styles.price}>$4.53</Text>
+
+          <TouchableOpacity style={styles.addButton}>
+            <Text style={styles.addButtonText}>+</Text>
+          </TouchableOpacity>
+        </View>
+      </View>
+    {/* </View> */}
+              </Pressable>
+              </Link>
+
+
+
+            <Link href="/product" asChild>
+            <Pressable style={styles.card}>
+
+      {/* <View style={styles.card}> */}
+      {/* Coffee Image */}
+      <Image
+              source={require("@/assets/images/product-4.png")}
+              // style={styles.imagePlaceholder}
+              style={styles.image}
+              />
+
+      {/* Info */}
+      <View style={styles.info}>
+        <Text style={styles.title}>Cappuccino</Text>
+        <Text style={styles.subtitle}>With chocolate</Text>
+
+        {/* Bottom row */}
+        <View style={styles.bottomRow}>
+          <Text style={styles.price}>$4.53</Text>
+
+          <TouchableOpacity style={styles.addButton}>
+            <Text style={styles.addButtonText}>+</Text>
+          </TouchableOpacity>
+        </View>
+      </View>
+    {/* </View> */}
+              </Pressable>
+              </Link>
+
+        </View>
+
+        <View style ={ styles.iconWrapper}>
+          <Image
+              source={require("@/assets/icon/Home.png")}
+              // style={styles.imagePlaceholder}
+        // style={styles.image}
+            />
+          <Image
+              source={require("@/assets/icon/Icon.png")}
+              
+            />
+          <Image
+              source={require("@/assets/icon/Icon (1).png")}
+              
+            />
+          <Image
+              source={require("@/assets/icon/Icon (2).png")}
+              
+            />
         </View>
       </View>
 

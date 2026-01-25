@@ -1,4 +1,4 @@
-import { View, Text, ScrollView, Pressable } from "react-native";
+import { View, Text, ScrollView, Pressable, Image } from "react-native";
 import { styles } from "@/styles/product";
 import ProductCard from "@/components/ProductCard";
 import { router } from "expo-router";
@@ -8,26 +8,53 @@ export default function ProductScreen() {
   return (
     <ScrollView style={styles.container}>
       {/* Hero image placeholder */}
-      <View style={styles.heroImage} 
-      />
-      <ProductCard/>
+      {/* <View style={styles.heroImage}  */}
+      {/* /> */}
+     <View>
+  <Image
+    source={require("@/assets/images/product-1.png")}
+    style={styles.imagePlaceholder}
+  />
+
+  {/* Top bar */}
+  <View style={styles.topBar}>
+    <Pressable style={styles.iconCircle} onPress={() => router.back()}>
+      <Text style={styles.iconText}>‹</Text>
+    </Pressable>
+
+    <Text style={styles.topTitle}>Detail</Text>
+
+    <View style={styles.iconCircle}>
+      <Image source={require("@/assets/icon/Icon.png")} />
+    </View>
+  </View>
+</View>
+
 
       {/* Title section */}
-      <View style={styles.header}>
+      <View style={styles.Header}>
         <Text style={styles.title}>Caffe Mocha</Text>
         <Text style={styles.subtitle}>Ice / Hot</Text>
+       <View style={styles.ratingRow}>
+  <View style={styles.ratingLeft}>
+    <Text style={styles.rating}>★ 4.8</Text>
+    <Text style={styles.ratingCount}>(230)</Text>
+  </View>
 
-        <View style={styles.ratingRow}>
-          <Text style={styles.rating}>★ 4.8</Text>
-          <Text style={styles.ratingCount}>(230)</Text>
-        </View>
-      </View>
+  <Image source={require("@/assets/icon/Superiority.png")} />
+</View>
+
+</View>
+
+      
 
       {/* Description */}
       <View style={styles.descriptionContainer}>
+        <Text style={styles.descriptionheader}> Description</Text>
         <Text style={styles.description}>
           A cappuccino is an approximately 150 ml beverage, with espresso coffee and steamed milk foam.
         </Text>
+        <Text> Read More</Text>
       </View>
 
       {/* Size selector */}

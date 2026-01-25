@@ -1,4 +1,5 @@
 import { StyleSheet } from "react-native";
+import { fonts } from "@/constants/fonts";
 
 const styles = StyleSheet.create({
   container: {
@@ -9,12 +10,52 @@ const styles = StyleSheet.create({
 
   header: {
     alignItems: "center",
+    gap: 100,
     marginBottom: 20,
+    flexDirection: "row",
+    justifyContent: "center",
+    paddingHorizontal: 20,
   },
+  
+  addressActions: {
+  flexDirection: "row",
+  marginTop: 12,
+},
+
+addressAction: {
+  borderWidth: 1,
+  borderColor: "#E5E7EB",
+  borderRadius: 20,
+  paddingHorizontal: 14,
+  paddingVertical: 6,
+  marginRight: 12,
+},
+
+addressActionText: {
+  fontSize: 12,
+  color: "#374151",
+  ...fonts.medium,
+},
+iconCircle: {
+  width: 40,
+  height: 40,
+  borderRadius: 20,
+  backgroundColor: "#FFFFFF",
+  justifyContent: "center",
+  alignItems: "center",
+
+  // subtle shadow
+  shadowColor: "#000",
+  shadowOpacity: 0.1,
+  shadowRadius: 6,
+  shadowOffset: { width: 0, height: 3 },
+  elevation: 4,
+},
 
   headerTitle: {
     fontSize: 18,
-    fontWeight: "600",
+    // fontWeight: "600",
+    ...fonts.semibold
   },
 
   toggle: {
@@ -41,11 +82,13 @@ const styles = StyleSheet.create({
 
   toggleActiveText: {
     color: "#FFFFFF",
-    fontWeight: "600",
+    // fontWeight: "600",
+    ...fonts.semibold
   },
 
   toggleInactiveText: {
     color: "#6B7280",
+    ...fonts.medium,
   },
 
   card: {
@@ -58,26 +101,31 @@ const styles = StyleSheet.create({
   },
 
   sectionTitle: {
-    fontWeight: "600",
+    // fontWeight: "600",
     marginBottom: 8,
+    ...fonts.bold
   },
 
   addressTitle: {
-    fontWeight: "500",
+    // fontWeight: "500",
+    ...fonts.semibold
   },
 
   addressText: {
     color: "#6B7280",
     marginTop: 4,
+    ...fonts.body
   },
 
   itemTitle: {
-    fontWeight: "600",
+    // fontWeight: "600",
+    ...fonts.bold
   },
 
   itemSubtitle: {
     color: "#6B7280",
     marginTop: 4,
+    ...fonts.semibold
   },
 
   discount: {
@@ -85,7 +133,37 @@ const styles = StyleSheet.create({
     padding: 14,
     borderRadius: 12,
     marginBottom: 16,
+    flexDirection: "row",
+    // gap: 20,
+    justifyContent: "space-around",
   },
+itemLeft: {
+  flexDirection: "row",
+  alignItems: "center",
+},
+
+itemImage: {
+  width: 48,
+  height: 48,
+  borderRadius: 12,
+  marginRight: 12,
+},
+
+quantityButton: {
+  width: 28,
+  height: 28,
+  borderRadius: 8,
+  borderWidth: 1,
+  borderColor: "#D1D5DB",
+  justifyContent: "center",
+  alignItems: "center",
+},
+
+quantityButtonText: {
+  fontSize: 18,
+  color: "#111827",
+  ...fonts.semibold,
+},
 
   row: {
     flexDirection: "row",
@@ -104,7 +182,8 @@ const styles = StyleSheet.create({
 
   orderButtonText: {
     color: "#FFFFFF",
-    fontWeight: "600",
+    // fontWeight: "600",
+    ...fonts.semibold,
     fontSize: 16,
   },
   itemRow: {
@@ -118,6 +197,10 @@ quantityRow: {
   alignItems: "center",
 },
 
+iconText: {
+  fontSize: 22,
+  color: "#111827",
+},
 quantityButton: {
   fontSize: 20,
   fontWeight: "600",
@@ -126,12 +209,14 @@ quantityButton: {
   borderWidth: 1,
   borderColor: "#D1D5DB",
   borderRadius: 8,
+  ...fonts.semibold
 },
 
 quantityText: {
   marginHorizontal: 12,
   fontSize: 16,
-  fontWeight: "600",
+  // fontWeight: "600",
+  ...fonts.semibold
 },
 paymentMethod: {
   flexDirection: "row",
@@ -149,11 +234,14 @@ paymentMethod: {
 paymentLabel: {
   color: "#6B7280",
   fontSize: 14,
+  ...fonts.bold
 },
 
 paymentValue: {
+  color: "#C67C4E",
   marginTop: 4,
-  fontWeight: "600",
+  // fontWeight: "600",
+  ...fonts.semibold,
   fontSize: 16,
 },
 

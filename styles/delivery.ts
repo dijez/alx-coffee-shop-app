@@ -12,27 +12,79 @@ const styles = StyleSheet.create({
     alignItems: "center",
     padding: 16,
   },
+back: {
+  fontSize: 22,
+  color: "#111827",
+},
+mapPlaceholder: {
+  flex: 1,
+  backgroundColor: "#E5E7EB",
+},
+infoCard: {
+  backgroundColor: "#FFFFFF",
+  padding: 20,
+  borderTopLeftRadius: 24,
+  borderTopRightRadius: 24,
+  marginTop: -24,
+},
+progressContainer: {
+  flexDirection: "row",
+  gap: 6,
+  marginVertical: 16,
+},
 
-  back: {
-    fontSize: 24,
-  },
+progressStep: {
+  flex: 1,
+  height: 5,
+  backgroundColor: "#E5E7EB",
+  borderRadius: 3,
+},
+
+progressStepActive: {
+  backgroundColor: "#22C55E",
+},
+
 
   title: {
     fontSize: 18,
     fontWeight: "600",
   },
 
-  mapPlaceholder: {
-    flex: 1,
-    backgroundColor: "#E5E7EB",
-  },
+statusRow: {
+  flexDirection: "row",
+  alignItems: "center",
+  gap: 16,
+  marginBottom: 20,
+},
 
-  infoCard: {
-    backgroundColor: "#FFFFFF",
-    padding: 20,
-    borderTopLeftRadius: 24,
-    borderTopRightRadius: 24,
-  },
+statusIcon: {
+  width: 40,
+  height: 40,
+  borderRadius: 20,
+  backgroundColor: "#F3F4F6",
+  justifyContent: "center",
+  alignItems: "center",
+},
+
+statusIconImage: {
+  width: 20,
+  height: 20,
+},
+
+statusText: {
+  flex: 1,
+},
+
+statusTitle: {
+  fontWeight: "600",
+  color: "#111827",
+},
+
+statusSubtitle: {
+  fontSize: 12,
+  color: "#6B7280",
+  marginTop: 4,
+},
 
   time: {
     fontSize: 16,
@@ -58,68 +110,50 @@ const styles = StyleSheet.create({
     borderRadius: 3,
   },
 
-  courierRow: {
-    flexDirection: "row",
-    alignItems: "center",
-  },
 
-  avatar: {
-    width: 48,
-    height: 48,
-    borderRadius: 24,
-    backgroundColor: "#D1D5DB",
-    marginRight: 12,
-  },
 
-  courierName: {
-    fontWeight: "600",
-  },
-
-  courierRole: {
-    color: "#6B7280",
-    fontSize: 12,
-  },
-  progressContainer: {
-  flexDirection: "row",
-  justifyContent: "space-between",
-  marginVertical: 16,
+icon: {
+  
 },
-
-progressStep: {
-  flex: 1,
-  height: 6,
-  backgroundColor: "#E5E7EB",
-  borderRadius: 3,
-  marginHorizontal: 4,
-},
-
-progressStepActive: {
-  backgroundColor: "#22C55E",
-},
-
-statusRow: {
-  flexDirection: "row",
-  alignItems: "center",
-  marginBottom: 16,
-},
-
-statusIcon: {
+iconCircle: {
   width: 40,
   height: 40,
   borderRadius: 20,
-  backgroundColor: "#D1D5DB",
+  backgroundColor: "#FFFFFF",
+  justifyContent: "center",
+  alignItems: "center",
+  shadowColor: "#000",
+  shadowOpacity: 0.1,
+  shadowRadius: 6,
+  shadowOffset: { width: 0, height: 3 },
+  elevation: 4,
+},
+
+courierRow: {
+  flexDirection: "row",
+  alignItems: "center",
+  marginTop: 8,
+},
+
+avatar: {
+  width: 48,
+  height: 48,
+  borderRadius: 24,
   marginRight: 12,
 },
 
-statusTitle: {
+courierName: {
   fontWeight: "600",
+  color: "#111827",
 },
 
-statusSubtitle: {
-  fontSize: 12,
+courierRole: {
   color: "#6B7280",
-  marginTop: 2,
+  fontSize: 12,
 },
+
+
+
 locationBar: {
   marginHorizontal: 16,
   marginBottom: 12,

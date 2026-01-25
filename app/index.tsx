@@ -1,6 +1,7 @@
 import { router } from "expo-router";
-import { View, Text,ScrollView, Pressable } from "react-native";
+import { View, Text,ScrollView, Pressable, Image } from "react-native";
 import { styles } from "@/styles";
+
 
 export default function Onboarding() {
 
@@ -9,8 +10,11 @@ export default function Onboarding() {
             <View style={styles.container}>
 
             {/* Image placeholder */}
-            <View style={styles.imagePlaceholder} />
-            
+            {/* <View style={styles.imagePlaceholder} /> */}
+              <Image
+              source={require("@/assets/images/onboarding.png")}
+              style={styles.imagePlaceholder}
+            />
              {/* Content */}
       <View style={styles.content}>
         <Text style={styles.title}>Fall in Love with Coffee in Blissful Delight!</Text>

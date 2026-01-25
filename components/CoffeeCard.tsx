@@ -7,11 +7,10 @@ export default function CoffeeCard() {
     <View style={styles.card}>
       {/* Coffee Image */}
       <Image
-        source={{
-          uri: "https://images.unsplash.com/photo-1511920170033-f8396924c348",
-        }}
+              source={require("@/assets/images/product-1.png")}
+              // style={styles.imagePlaceholder}
         style={styles.image}
-      />
+            />
 
       {/* Info */}
       <View style={styles.info}>

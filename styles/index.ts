@@ -9,7 +9,10 @@ const styles = StyleSheet.create({
 
   imagePlaceholder: {
     flex: 1,
-    backgroundColor: "#1F2937",
+    // backgroundColor: "#1F2937",
+    width: 375,
+    height: 536,
+    alignContent: "center"
   },
 
   content: {
@@ -20,20 +23,41 @@ const styles = StyleSheet.create({
   title: {
     ...fonts.bold,
     // fontFamily: "Sora-Bold",
-    fontSize: 28,
+    fontSize: 31,
     color: "#FFFFFF",
-    fontWeight: "700",
-    marginBottom: 12,
+   width: 327,
+// height: 194,
+// top: 24,
+bottom: 50,
+left: 24,
+gap: 8,
+opacity: 1,
+textAlign: "center"
   },
 
   subtitle: {
     color: "#D1D5DB",
     fontSize: 14,
+    width: 290,
+    // height: 194,
+    // top: 2,
+    left: 24,
     marginBottom: 24,
+    textAlign: "center",
+    lineHeight: 20
   },
 button: {
     backgroundColor: "#C67C4E",
-    paddingVertical: 16,
+    // paddingVertical: 16,
+    paddingTop: 16,
+    paddingRight: 20,
+    paddingBottom: 16,
+    paddingLeft: 20,
+    gap: 10,
+    // top: 250,
+    left: 24,
+    width: 327,
+    // height: 50,
     borderRadius: 16,
     alignItems: "center",
   },
@@ -57,3 +81,4 @@ button: {
 })
 
 export {styles}
+
